@@ -1,0 +1,531 @@
+/* =========================
+   GENERAL DESIGN
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f5f2ec;
+    color: #253647;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+section {
+    width: 100%;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background-color: #192b3b;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+header h2,
+.logo {
+    color: #ffffff;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 5px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 10px 17px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+    color: #e5ad76;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   CONTACT HEADING
+========================= */
+
+.contact-heading {
+    background:
+        linear-gradient(
+            rgba(25, 43, 59, 0.65),
+            rgba(38, 62, 82, 0.65)
+        ),
+        url("image/AdobeStock_111744098-1024x683\ \(1\).jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    text-align: center;
+    padding: 65px 8%;
+    border-bottom: 5px solid #c58c59;
+}
+
+.contact-heading h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.contact-heading p {
+    color: #e1e6e9;
+    font-size: 20px;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+
+/* =========================
+   CONTACT INFORMATION
+========================= */
+
+.contact-section {
+    padding: 65px 8%;
+    background-color: #f5f2ec;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    border-top: 5px solid #c58c59;
+    box-shadow: 0 8px 25px rgba(25, 43, 59, 0.10);
+    max-width: 950px;
+    margin: 0 auto;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(25, 43, 59, 0.15);
+}
+
+.card h2 {
+    font-size: 32px;
+    color: #263e52;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 24px;
+    color: #263e52;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #65717a;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.card a {
+    color: #b47b45;
+    font-size: 19px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.card a:hover {
+    color: #263e52;
+    text-decoration: underline;
+}
+
+
+/* =========================
+   MESSAGE SECTION
+========================= */
+
+.message-section {
+    padding: 65px 8%;
+    background-color: #e9e5dc;
+    text-align: center;
+}
+
+.message-section h2 {
+    font-size: 32px;
+    color: #263e52;
+    margin-bottom: 15px;
+}
+
+.message-section > p {
+    color: #65717a;
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+
+/* =========================
+   CONTACT FORM
+========================= */
+
+.message-section form {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 15px;
+    border-top: 5px solid #c58c59;
+    box-shadow: 0 8px 25px rgba(25, 43, 59, 0.10);
+    text-align: left;
+}
+
+.message-section label {
+    display: block;
+    margin-bottom: 8px;
+    color: #263e52;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.message-section input,
+.message-section textarea,
+.message-section select {
+    width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #d5d9dc;
+    border-radius: 8px;
+    background-color: #faf9f7;
+    color: #253647;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.message-section input:focus,
+.message-section textarea:focus,
+.message-section select:focus {
+    outline: none;
+    border-color: #c58c59;
+    background-color: #ffffff;
+    box-shadow: 0 0 8px rgba(197, 140, 89, 0.25);
+}
+
+.message-section textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+
+/* =========================
+   SEND BUTTON
+========================= */
+
+.message-section button {
+    background-color: #263e52;
+    color: #ffffff;
+    border: none;
+    padding: 13px 30px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.message-section button:hover {
+    background-color: #d6b98c;
+    color: #192b3b;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(25, 43, 59, 0.15);
+}
+
+
+/* =========================
+   FINAL MESSAGE
+========================= */
+
+.final-message {
+    text-align: center;
+    padding: 65px 8%;
+    background-color: #f5f2ec;
+}
+
+.final-message h2 {
+    color: #263e52;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.final-message p {
+    color: #65717a;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #192b3b;
+    color: #dce1e5;
+    text-align: center;
+    padding: 25px 8%;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+footer a {
+    color: #d6b98c;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: #ffffff;
+}
+
+
+/* =========================
+   FOOTER NAVIGATION
+========================= */
+
+footer nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+footer nav a {
+    color: #ffffff;
+    font-size: 14px;
+    padding: 9px 15px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+footer nav a:hover,
+footer nav a.active {
+    background-color: #d6b98c;
+    color: #192b3b;
+    text-decoration: none;
+}
+
+
+/* =========================
+   TABLET DESIGN
+========================= */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 5%;
+    }
+
+    header h2,
+    .logo {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 8px;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 8px 13px;
+    }
+
+    .contact-heading {
+        padding: 45px 6%;
+    }
+
+    .contact-heading h1 {
+        font-size: 36px;
+    }
+
+    .contact-heading p {
+        font-size: 17px;
+    }
+
+    .contact-section {
+        padding: 40px 6%;
+    }
+
+    .card {
+        padding: 25px;
+    }
+
+    .card h2 {
+        font-size: 26px;
+    }
+
+    .card h3 {
+        font-size: 21px;
+    }
+
+    .card p {
+        font-size: 16px;
+    }
+
+    .card a {
+        font-size: 17px;
+    }
+
+    .message-section {
+        padding: 45px 6%;
+    }
+
+    .message-section h2 {
+        font-size: 26px;
+    }
+
+    .message-section form {
+        padding: 25px;
+    }
+
+    .final-message {
+        padding: 45px 6%;
+    }
+
+    .final-message h2 {
+        font-size: 25px;
+    }
+
+    .final-message p {
+        font-size: 16px;
+    }
+}
+
+
+/* =========================
+   SMALL MOBILE DESIGN
+========================= */
+
+@media screen and (max-width: 480px) {
+
+    header {
+        padding: 12px 4%;
+    }
+
+    header h2,
+    .logo {
+        font-size: 21px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 7px 10px;
+    }
+
+    .contact-heading {
+        padding: 35px 5%;
+    }
+
+    .contact-heading h1 {
+        font-size: 30px;
+    }
+
+    .contact-heading p {
+        font-size: 15px;
+    }
+
+    .contact-section,
+    .message-section,
+    .final-message {
+        padding: 35px 5%;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .card h2 {
+        font-size: 23px;
+    }
+
+    .card h3 {
+        font-size: 19px;
+    }
+
+    .message-section form {
+        padding: 20px;
+    }
+
+    .message-section label {
+        font-size: 16px;
+    }
+
+    .message-section button {
+        width: 100%;
+    }
+
+    .final-message h2 {
+        font-size: 22px;
+    }
+
+    footer {
+        padding: 20px 5%;
+    }
+
+    footer nav {
+        gap: 6px;
+    }
+
+    footer nav a {
+        font-size: 12px;
+        padding: 7px 10px;
+    }
+}

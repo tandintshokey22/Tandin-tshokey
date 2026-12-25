@@ -1,0 +1,359 @@
+
+/* =========================
+   GENERAL DESIGN
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f5f2ec;
+    color:#e5ad76;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background-color: #192b3b;
+    padding: 4px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: white;
+    font-size: 23px;
+    letter-spacing: 1px;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: #eeeeee;
+    font-size: 15px;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #e5ad76;
+    transform: translate(-3px);
+}
+
+
+/* =========================
+   MAIN HEADING
+========================= */
+
+.about-heading {
+    background:
+        linear-gradient(
+            rgba(25, 43, 59, 0.55),
+            rgba(25, 43, 59, 0.55)
+        ),
+        url("image/bckimage.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.about-heading h1 {
+    font-size: 52px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.about-heading p {
+    color: #e1e6e9;
+    font-size: 24px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-section {
+    padding: 70px 10%;
+    background-color: #f5f2ec;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-section h2 {
+    color: black;
+    font-size: 29px;
+    margin-top: 35px;
+    margin-bottom: 18px;
+    padding-left: 15px;
+    border-left: 4px solid #c58c59;
+}
+
+.about-section h2:first-child {
+    margin-top: 0;
+}
+
+.about-section p {
+    color: #626c75;
+    font-size: 25px;
+    line-height: 1.9;
+    max-width: 100%;
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #192b3b;
+    color: #f5f2ec;
+    padding: 40px 8% 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding-bottom: 30px;
+}
+
+.footer-about {
+    max-width: 350px;
+}
+
+.footer-about h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+    color: #d6b98c;
+}
+
+.footer-content h3 {
+    margin-bottom: 15px;
+    color: #d6b98c;
+}
+
+.footer-content p {
+    line-height: 1.8;
+    font-size: 21px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links a {
+    color: #f5f2ec;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #d6b98c;
+}
+
+.footer-message {
+    max-width: 250px;
+}
+
+
+/* =========================
+   FOOTER NAVIGATION
+========================= */
+
+footer nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+footer nav a {
+    color: white;
+    font-size: 14px;
+    padding: 8px 16px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+footer nav a:hover,
+footer nav a.active {
+    background-color: #d6b98c;
+    color: #192b3b;
+}
+
+
+/* =========================
+   FOOTER BOTTOM
+========================= */
+
+.footer-bottom {
+    border-top: 1px solid #53616c;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 13px;
+    line-height: 2;
+}
+
+
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 5%;
+    }
+
+    header h2 {
+        font-size: 22px;
+    }
+
+    nav {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 7px 12px;
+    }
+
+    .about-heading {
+        padding: 60px 8%;
+    }
+
+    .about-heading h1 {
+        font-size: 38px;
+    }
+
+    .about-heading p {
+        font-size: 15px;
+    }
+
+    .about-section {
+        padding: 45px 8%;
+    }
+
+    .about-section h2 {
+        font-size: 24px;
+    }
+
+    .about-section p {
+        font-size: 15px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .footer-about,
+    .footer-message {
+        max-width: 100%;
+    }
+
+    footer {
+        padding: 35px 8% 20px;
+    }
+}
+
+
+/* =========================
+   SMALL MOBILE SCREENS
+========================= */
+
+@media screen and (max-width: 480px) {
+
+    header {
+        padding: 12px 4%;
+    }
+
+    header h2 {
+        font-size: 20px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 6px 10px;
+    }
+
+    .about-heading {
+        padding: 45px 6%;
+    }
+
+    .about-heading h1 {
+        font-size: 32px;
+    }
+
+    .about-section {
+        padding: 35px 6%;
+    }
+
+    .about-section h2 {
+        font-size: 22px;
+    }
+
+    footer nav {
+        gap: 6px;
+    }
+
+    footer nav a {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+
+    .footer-bottom {
+        font-size: 12px;
+    }
+}
